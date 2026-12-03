@@ -113,9 +113,9 @@ sequenceDiagram
 ### 1. Clean Account & Subscription Hygiene
 
 > [!NOTE]
-> A clean US IP alone will not protect an account funded with flagged virtual cards or shared across multiple buyers.
-> - Always use your **own personal Claude account** (never shared/pooled accounts).
-> - If you lack an international credit card and want a clean, password-free way to subscribe or renew **Claude Pro / Max** directly on your personal account (with subscription warranty), see 👉 **[OKSub Claude Pro / Max Direct Top-Up & Anti-Ban Info](https://oksub.net/claude)** and our **[Claude Anti-Ban Field Guide (`anti-claude`)](https://github.com/sunreview/anti-claude)**.
+> A clean US IP alone will not protect an account shared across multiple users or funded with flagged virtual cards.
+> - Always use a **dedicated single-user Claude account** (one VPS, one IP, one account).
+> - If you lack an international credit card and want a clean, ready-to-use **KYC-free Claude Pro / Max 5x dedicated account** to pair with this static US VPS workflow, check 👉 **[OKSub KYC-Free Claude Pro / Max 5x Accounts (`oksub.net/claude`)](https://oksub.net/claude)** and our **[Claude Anti-Ban Field Guide (`anti-claude`)](https://github.com/sunreview/anti-claude)**.
 
 ### 2. Server Spec Selection Rules
 
@@ -377,7 +377,7 @@ flowchart LR
 ## 🛡️ 8. Anti-Ban Rules & Maintenance Cheat Sheet
 
 1. **One VPS, One IP, One Account**: Never rotate multiple Claude accounts on the same VPS or share the server as a public proxy.
-2. **Never Register or Bind Risky Cards on a VPS**: Keep signup/billing clean; if you need hassle-free personal-account renewal for Claude Pro / Max without international credit cards or password sharing, check 👉 **[OKSub Claude Subscription Hub (`oksub.net/claude`)](https://oksub.net/claude)**.
+2. **Never Register or Bind Risky Cards on a VPS**: Keep signup/billing clean; if you don't have an international card and want a ready-made KYC-free dedicated Claude Pro / Max 5x account, check 👉 **[OKSub Claude Hub (`oksub.net/claude`)](https://oksub.net/claude)**.
 3. **Lock Down Firewall**: Only expose port `22` (SSH); **never** open port `3389` publicly.
 4. **Re-auth Later**: If your OAuth session ever expires, run `systemctl start xrdp-sesman xrdp`, re-authenticate over the SSH tunnel, and `stop` xRDP again.
 
@@ -392,7 +392,7 @@ Explore the rest of our open-source Claude anti-ban and subscription series:
 | 🛡️ **Anti-Ban Playbook** | [anti-claude](https://github.com/sunreview/anti-claude) | Deep dive into Anthropic risk signals, account hygiene, and ban prevention |
 | 🌐 **Self-Hosted Anti-Ban Proxy** | [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) | VLESS-Reality + Hysteria2 one-click setup, Clash Verge config & DNS leak prevention |
 | 🔌 **Static Exit + CLIProxyAPI** | [claude-pro-cliproxyapi-mac](https://github.com/sunreview/claude-pro-cliproxyapi-mac) | Authorize Claude Pro on a static server exit and connect macOS Claude Code via CLIProxyAPI |
-| 💳 **Claude Pro / Max Self-Service Top-Up** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) · [OKSub](https://oksub.net/claude) | Personal-account Claude Pro / Max top-up (no password required, Organization ID flow, 30-day warranty) |
+| 💳 **KYC-Free Claude Pro / Max Guide** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) · [OKSub](https://oksub.net/claude) | Getting & safely using KYC-free Claude Pro / Max 5x dedicated accounts (Claude Code ready) |
 | 📱 **iOS Apple IAP Guide** | [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO) | Subscribing to ChatGPT / Claude safely via iPhone / App Store |
 
 > ⭐ Found this guide helpful? Drop a **Star ⭐** to bookmark it for later!

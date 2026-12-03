@@ -111,9 +111,9 @@ sequenceDiagram
 ### 1. 账号与订阅防封前提（先有干净号，再配干净 IP）
 
 > [!NOTE]
-> **网络防封与支付防封缺一不可**：即便服务器 IP 非常纯净，如果账号本身是“拼车合租号”或用高风控黑卡 / 虚拟卡开通的，依然容易触发 Anthropic 的批量风控。
-> - 建议优先使用**本人独立账号**开通 **Claude Pro / Max** 订阅，聊天记录与权限完全归自己掌控；
-> - 如果国内没有稳定的海外信用卡，不想折腾易拒付的虚拟卡、又想避开共享成品号的风险，可以参考正规个人号自助直充渠道（无需提供账号密码，直接充到自己账号并带订阅质保）：👉 **[OKSub Claude Pro / Max 个人号自助直充与防封指引](https://oksub.net/claude)**；
+> **网络防封与账号源头缺一不可**：即便服务器 IP 非常纯净，如果账号本身是“多人拼车共享号”或用高风控虚拟卡乱绑的，依然容易触发 Anthropic 封控。
+> - 建议务必使用**独享账号**（一机一号一 IP），切勿多人拼车共用；
+> - 如果国内没有海外信用卡、且因 Anthropic 风控加重不便自行代充/绑卡，可直接获取稳定的独享免 KYC 账号并搭配本指南的固定美国 VPS 登录使用：👉 **[OKSub 免 KYC Claude Pro / Max 5x 独享成品号](https://oksub.net/claude)**；
 > - 如需系统了解 Claude 账号防封底层原理与日常风控避坑，推荐配合阅读 👉 **[Claude 防封号经验与指南（anti-claude）](https://github.com/sunreview/anti-claude)**。
 
 ### 2. 服务器硬件与系统选型法则
@@ -439,7 +439,7 @@ mutagen sync terminate claude-work # 停止并删除同步任务
 
 ### ✅ Claude 账号防封 4 条铁律
 1. **一机一号一 IP**：这台美国 VPS **只登录你自己的 1 个 Claude 账号**，不要多人共用、不要来回切换多个号。
-2. **禁止在 VPS 上注册新号或乱绑高危卡**：注册和支付是 Anthropic 风控最严的环节，不要在 VPS 上批量注册或用来源不明的虚拟黑卡；需要稳定续费本人 Claude Pro / Max 账号的用户，可参考无密码个人号直充方案（支持 30 天质保）：🔗 **[OKSub Claude 订阅与防封中心（oksub.net/claude）](https://oksub.net/claude)**。
+2. **禁止在 VPS 上注册新号或乱绑高危卡**：注册和支付是 Anthropic 风控最严的环节，不要在 VPS 上批量注册或用来源不明的虚拟黑卡；没有海外信用卡的用户可直接通过靠谱渠道获取独享免 KYC 成品号并在固定 VPS 上养号使用：🔗 **[OKSub 免 KYC Claude Pro / Max 5x 成品号（oksub.net/claude）](https://oksub.net/claude)**。
 3. **保护好纯净 IP 资产**：千万不要把低风险好 IP 拿去做公开代理节点、批量爬虫或外借他人，避免邻居/业务连坐污染 IP。
 4. **安全组最小化**：服务器防火墙只放行 `22` 端口，**绝对不要对公网开放 `3389`**。
 
@@ -466,7 +466,7 @@ mutagen sync terminate claude-work # 停止并删除同步任务
 | 🛡️ **防封总纲** | [anti-claude（Claude 防封号经验与指南）](https://github.com/sunreview/anti-claude) | 系统梳理 Anthropic 风控触发机制、养号习惯与常见封号避坑经验 |
 | 🌐 **自建防封代理** | [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) | VLESS-Reality + Hysteria2 一键部署 + Clash Verge 配置 + DNS 防泄露（含 Claude Code Skill） |
 | 🔌 **固定出口 + CLIProxyAPI** | [claude-pro-cliproxyapi-mac](https://github.com/sunreview/claude-pro-cliproxyapi-mac) | 固定出口授权 Claude Pro，Mac 本地 Claude Code 接入 CLIProxyAPI 架构与排障 |
-| 💳 **Claude 个人号自助直充** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) · [OKSub 官网](https://oksub.net/claude) | 2026 Claude Pro / Max 微信 & USDT 免密自助充值到本人账号（Organization ID 授权、30 天质保） |
+| 💳 **免 KYC 成品号指南** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) · [OKSub 官网](https://oksub.net/claude) | 2026 免 KYC Claude Pro / Max 5x 成品号购买与安全登录教程（支持 Claude Code） |
 | 📱 **iPhone 内购订阅方案** | [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO) | 适合 iOS 用户的 ChatGPT / Claude 会员苹果内购订阅实战指南 |
 
 > ⭐ 如果这份实战避坑指南帮你省去了折腾和封号的烦恼，欢迎点个 **Star ⭐** 收藏备用！
