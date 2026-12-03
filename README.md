@@ -1,12 +1,17 @@
-# 🛡️ Claude 防封实战：Mac + 美国独立 VPS 部署 Claude Code 完全指南
+# 🚀 2026 最好的 Claude 防封技巧：Mac + 美国独立 VPS 部署 Claude Code 完全实战指南
+
+<p align="center">
+  <b>简体中文</b> &nbsp;|&nbsp; <a href="./README.en.md">English</a>
+</p>
 
 [![Platform](https://img.shields.io/badge/Client-macOS%20%7C%20VS%20Code%20%7C%20Cursor-007ACC?style=flat-square)](https://code.visualstudio.com/)
 [![Server](https://img.shields.io/badge/Server-Ubuntu%2024.04%20LTS-E95420?style=flat-square)](https://ubuntu.com/)
-[![Claude Code](https://img.shields.io/badge/AI-Claude%20Code%20Anti--Ban-D97757?style=flat-square)](https://oksub.net/claude)
+[![Claude Code](https://img.shields.io/badge/AI-Claude%20Code%20Anti--Ban%202026-D97757?style=flat-square)](https://oksub.net/claude)
+[![Guide](https://img.shields.io/badge/OKSub-Claude%20Pro%20%2F%20Max-10B981?style=flat-square)](https://oksub.net/claude)
 
 > **固定美国原生 / 双 ISP 独立 IP 防风控 · 按需桌面授权 · VS Code Remote-SSH 零延迟开发 · Mac ↔ 服务器全场景文件同步** ✨
 
-在国内长期重度使用 **Claude Code（Claude Pro / Max）**，最容易踩的两个封号雷区就是 **① 多人共用机场/频繁切换 IP 触发地区风控**，以及 **② 使用共享号、黑卡或高危虚拟卡触发支付风控**。
+在国内长期重度使用 **Claude Code（Claude Pro / Max）**，最容易踩的两个封号雷区就是 **① 多人共用机场 / 频繁切换 IP 触发地区风控**，以及 **② 使用共享号、黑卡或高危虚拟卡触发支付风控**。
 
 本指南基于真实从零搭建全过程整理，教你用最低成本搭一套**最稳、最省内存、最抗封号**的云端 Claude Code 工作流，涵盖 **云服务器选购避坑、IP 纯净度体检、KVM 内存假象排雷、Ubuntu 24.04 轻量桌面与 Chrome 部署、SSH 加密隧道安全登录、VS Code Remote-SSH 日常开发，以及 Mac ↔ 服务器文件互传与实时同步**。
 
@@ -22,6 +27,7 @@
 - [六、切换主力模式：Mac 配置免密 SSH + VS Code Remote-SSH](#-六切换主力模式mac-配置免密-ssh--vs-code-remote-ssh)
 - [七、Mac 与服务器文件互传与实时同步方案](#-七mac-与服务器文件互传与实时同步方案)
 - [八、长期防封保号铁律与运维速查](#-八长期防封保号铁律与运维速查)
+- [九、Claude 防封与订阅系列指南（扩展阅读）](#-九claude-防封与订阅系列指南扩展阅读)
 
 ---
 
@@ -105,9 +111,10 @@ sequenceDiagram
 ### 1. 账号与订阅防封前提（先有干净号，再配干净 IP）
 
 > [!NOTE]
-> **网络防封与支付防封缺一不可**：即便服务器 IP 非常纯净，如果账号本身是“拼车合租号”或用高风控黑卡/虚拟卡开通的，依然容易触发 Anthropic 的批量风控。
+> **网络防封与支付防封缺一不可**：即便服务器 IP 非常纯净，如果账号本身是“拼车合租号”或用高风控黑卡 / 虚拟卡开通的，依然容易触发 Anthropic 的批量风控。
 > - 建议优先使用**本人独立账号**开通 **Claude Pro / Max** 订阅，聊天记录与权限完全归自己掌控；
-> - 如果国内没有稳定的海外信用卡，不想折腾易拒付的虚拟卡、又想避开共享成品号的风险，可以参考正规个人号自助直充渠道（无需提供账号密码，直接充到自己账号并带订阅质保）：👉 **[OKSub Claude Pro / Max 个人号自助直充与防封指引](https://oksub.net/claude)**。
+> - 如果国内没有稳定的海外信用卡，不想折腾易拒付的虚拟卡、又想避开共享成品号的风险，可以参考正规个人号自助直充渠道（无需提供账号密码，直接充到自己账号并带订阅质保）：👉 **[OKSub Claude Pro / Max 个人号自助直充与防封指引](https://oksub.net/claude)**；
+> - 如需系统了解 Claude 账号防封底层原理与日常风控避坑，推荐配合阅读 👉 **[Claude 防封号经验与指南（anti-claude）](https://github.com/sunreview/anti-claude)**。
 
 ### 2. 服务器硬件与系统选型法则
 
@@ -450,6 +457,16 @@ mutagen sync terminate claude-work # 停止并删除同步任务
 
 ---
 
-### ⭐ 相关推荐
-- **Claude Pro / Max 个人独享账号自助订阅（免密码、支持微信/USDT、30天质保）**：[https://oksub.net/claude](https://oksub.net/claude)
-- 如果这份实战避坑指南帮你省去了折腾和封号的烦恼，欢迎点个 **Star ⭐** 收藏备用！
+## 📚 九、Claude 防封与订阅系列指南（扩展阅读）
+
+如果你希望搭建更完整的 Claude 防封网络环境，或了解国内如何安全开通与续费 Claude Pro / Max，强烈建议结合以下系列开源实战文档一起阅读：
+
+| 专题方向 | 开源仓库 / 入口 | 核心亮点 |
+| :--- | :--- | :--- |
+| 🛡️ **防封总纲** | [anti-claude（Claude 防封号经验与指南）](https://github.com/sunreview/anti-claude) | 系统梳理 Anthropic 风控触发机制、养号习惯与常见封号避坑经验 |
+| 🌐 **自建防封代理** | [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) | VLESS-Reality + Hysteria2 一键部署 + Clash Verge 配置 + DNS 防泄露（含 Claude Code Skill） |
+| 🔌 **固定出口 + CLIProxyAPI** | [claude-pro-cliproxyapi-mac](https://github.com/sunreview/claude-pro-cliproxyapi-mac) | 固定出口授权 Claude Pro，Mac 本地 Claude Code 接入 CLIProxyAPI 架构与排障 |
+| 💳 **Claude 个人号自助直充** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) · [OKSub 官网](https://oksub.net/claude) | 2026 Claude Pro / Max 微信 & USDT 免密自助充值到本人账号（Organization ID 授权、30 天质保） |
+| 📱 **iPhone 内购订阅方案** | [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO) | 适合 iOS 用户的 ChatGPT / Claude 会员苹果内购订阅实战指南 |
+
+> ⭐ 如果这份实战避坑指南帮你省去了折腾和封号的烦恼，欢迎点个 **Star ⭐** 收藏备用！
