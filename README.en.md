@@ -21,6 +21,7 @@ This step-by-step production guide shows you how to deploy **Claude Code** on an
 
 ## 📑 Table of Contents
 
+- [⚡ One-Prompt Auto-Deploy (Let AI Do Everything for You)](#-one-prompt-auto-deploy-let-ai-do-everything-for-you)
 - [1. Hybrid Architecture Overview](#-1-hybrid-architecture-overview)
 - [2. Prerequisites & Choosing the Right US VPS](#-2-prerequisites--choosing-the-right-us-vps)
 - [3. Pre-Flight Checks: IP Reputation & KVM RAM Myth](#-3-pre-flight-checks-ip-reputation--kvm-ram-myth)
@@ -30,6 +31,20 @@ This step-by-step production guide shows you how to deploy **Claude Code** on an
 - [7. Mac ↔ Server File Transfer & Real-Time Sync](#-7-mac--server-file-transfer--real-time-sync)
 - [8. Anti-Ban Rules & Maintenance Cheat Sheet](#-8-anti-ban-rules--maintenance-cheat-sheet)
 - [9. Related Claude Anti-Ban & Subscription Guides](#-9-related-claude-anti-ban--subscription-guides)
+
+---
+
+## ⚡ One-Prompt Auto-Deploy (Let AI Do Everything for You)
+
+Don't want to run every command manually? Once you have your fresh US Ubuntu 24.04 VPS, simply replace `xxxxx` below and paste this single prompt into your local AI coding agent (**Codex, Gemini / Antigravity, Cursor, Claude Code**, etc.)—it will run the IP check, install XFCE + xRDP + Chrome + Claude Code, configure passwordless SSH on your Mac, and pause cleanly when it's time for you to sign in to Claude:
+
+```text
+Server IP: xxxxx, Server root password: xxxxx
+This is my new VPS. Please follow https://github.com/sunreview/anti-ban-claude-code-vps-guide/blob/main/README.en.md to deploy Claude Code on this server and configure the local macOS SSH / Remote-SSH setup for me. Pause when it's time to log into my Claude account on the server so I can complete the login myself.
+```
+
+> [!TIP]
+> **Security tip**: Only paste your temporary server password into a trusted local agent, and run `passwd root` after setup is complete so daily access uses your SSH key exclusively.
 
 ---
 
