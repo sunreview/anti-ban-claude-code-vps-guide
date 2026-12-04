@@ -34,7 +34,7 @@ This step-by-step production guide shows you how to deploy **Claude Code** on an
 - [6. Daily Workflow: Passwordless SSH + VS Code Remote-SSH + tmux](#-6-daily-workflow-passwordless-ssh--vs-code-remote-ssh--tmux)
 - [7. Mac ↔ Server File Transfer & Real-Time Sync](#-7-mac--server-file-transfer--real-time-sync)
 - [8. Anti-Ban Rules & Maintenance Cheat Sheet](#-8-anti-ban-rules--maintenance-cheat-sheet)
-- [9. Related Claude Anti-Ban & Subscription Guides](#-9-related-claude-anti-ban--subscription-guides)
+- [9. Claude Pro / Max Account Guide](#-9-claude-pro--max-account-guide)
 
 ---
 
@@ -402,16 +402,10 @@ flowchart LR
 
 ---
 
-## 📚 9. Related Claude Anti-Ban & Subscription Guides
-
-Explore the rest of our open-source Claude anti-ban and subscription series:
+## 📚 9. Claude Pro / Max Account Guide
 
 | Topic | Repository / Resource | Highlights |
 | :--- | :--- | :--- |
-| 🛡️ **Anti-Ban Playbook** | [anti-claude](https://github.com/sunreview/anti-claude) | Deep dive into Anthropic risk signals, account hygiene, and ban prevention |
-| 🌐 **Self-Hosted Anti-Ban Proxy** | [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) | VLESS-Reality + Hysteria2 one-click setup, Clash Verge config & DNS leak prevention |
-| 🔌 **Static Exit + CLIProxyAPI** | [claude-pro-cliproxyapi-mac](https://github.com/sunreview/claude-pro-cliproxyapi-mac) | Authorize Claude Pro on a static server exit and connect macOS Claude Code via CLIProxyAPI |
 | 💳 **KYC-Free Claude Pro / Max Guide** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) · [OKSub](https://oksub.net/claude) | Getting & safely using KYC-free Claude Pro / Max 5x dedicated accounts (Claude Code ready) |
-| 📱 **iOS Apple IAP Guide** | [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO) | Subscribing to ChatGPT / Claude safely via iPhone / App Store |
 
 > ⭐ Found this guide helpful? Drop a **Star ⭐** to bookmark it for later!

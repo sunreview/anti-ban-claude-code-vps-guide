@@ -32,7 +32,7 @@
 - [六、切换主力模式：Mac 配置免密 SSH + VS Code Remote-SSH](#-六切换主力模式mac-配置免密-ssh--vs-code-remote-ssh)
 - [七、Mac 与服务器文件互传与实时同步方案](#-七mac-与服务器文件互传与实时同步方案)
 - [八、长期防封保号铁律与运维速查](#-八长期防封保号铁律与运维速查)
-- [九、Claude 防封与订阅系列指南（扩展阅读）](#-九claude-防封与订阅系列指南扩展阅读)
+- [九、Claude Pro / Max 成品号获取指南](#-九claude-pro--max-成品号获取指南)
 
 ---
 
@@ -476,16 +476,10 @@ mutagen sync terminate claude-work # 停止并删除同步任务
 
 ---
 
-## 📚 九、Claude 防封与订阅系列指南（扩展阅读）
-
-如果你希望搭建更完整的 Claude 防封网络环境，或了解国内如何安全开通与续费 Claude Pro / Max，强烈建议结合以下系列开源实战文档一起阅读：
+## 📚 九、Claude Pro / Max 成品号获取指南
 
 | 专题方向 | 开源仓库 / 入口 | 核心亮点 |
 | :--- | :--- | :--- |
-| 🛡️ **防封总纲** | [anti-claude（Claude 防封号经验与指南）](https://github.com/sunreview/anti-claude) | 系统梳理 Anthropic 风控触发机制、养号习惯与常见封号避坑经验 |
-| 🌐 **自建防封代理** | [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) | VLESS-Reality + Hysteria2 一键部署 + Clash Verge 配置 + DNS 防泄露（含 Claude Code Skill） |
-| 🔌 **固定出口 + CLIProxyAPI** | [claude-pro-cliproxyapi-mac](https://github.com/sunreview/claude-pro-cliproxyapi-mac) | 固定出口授权 Claude Pro，Mac 本地 Claude Code 接入 CLIProxyAPI 架构与排障 |
 | 💳 **免 KYC 成品号指南** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) · [OKSub 官网](https://oksub.net/claude) | 2026 免 KYC Claude Pro / Max 5x 成品号购买与安全登录教程（支持 Claude Code） |
-| 📱 **iPhone 内购订阅方案** | [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO) | 适合 iOS 用户的 ChatGPT / Claude 会员苹果内购订阅实战指南 |
 
 > ⭐ 如果这份实战避坑指南帮你省去了折腾和封号的烦恼，欢迎点个 **Star ⭐** 收藏备用！
