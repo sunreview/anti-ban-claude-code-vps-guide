@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./images/hero-logo.jpg" alt="Claude Code mascot safely locked inside a dedicated US VPS communicating with a macOS developer over OpenSSH" width="100%" />
+</p>
+
 # 🚀 Best Claude Anti-Ban Guide (2026): Deploy Claude Code on a Dedicated US VPS from macOS
 
 <p align="center">

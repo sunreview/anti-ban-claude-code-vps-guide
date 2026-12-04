@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./images/hero-logo.jpg" alt="Claude Code 安全锁在美国独立 VPS 内通过 OpenSSH 与 Mac 开发者通信" width="100%" />
+</p>
+
 # 🚀 2026 最好的 Claude 防封技巧：Mac + 美国独立 VPS 部署 Claude Code 完全实战指南
 
 <p align="center">
